@@ -1,0 +1,33 @@
+# Windows Light: Visual Studio 2026 "Cool Breeze" (Light base) for Omarchy.
+# Values come from the theme data exported from Visual Studio.
+mode = "light"
+
+accent = "#1e394a"             # Cool Breeze AccentFillDefault / EnvironmentBorder
+selection = "#a7c6db"          # Cool Breeze EnvironmentBackground
+muted = "#616161"              # TextFillSecondary (#000000 at 62% on white)
+
+background = "#ffffff"         # editor / EnvironmentLayeredBackground
+dark_background = "#f7fafc"    # Cool Breeze EnvironmentHeader / EnvironmentTab
+darker_background = "#eeeeee"  # SolidBackgroundFillSecondary
+lighter_background = "#f3f3f3" # SolidBackgroundFillBase
+
+foreground = "#1b1b1b"         # TextFillPrimary (#000000 at 89% on white)
+dark_foreground = "#8d8d8d"    # TextFillTertiary
+light_foreground = "#4d4d4d"   # Cool Breeze TextFillSecondary
+bright_foreground = "#000000"  # Plain Text / Selected Line Number
+
+red = "#c42b1c"                # SystemFillCritical
+yellow = "#9d5d00"             # SystemFillCaution
+orange = "#ca5100"
+green = "#0f7b0f"              # SystemFillSuccess
+cyan = "#2b91af"               # class / type names
+blue = "#0000ff"               # Keyword
+magenta = "#865fc5"
+brown = "#74531f"              # method name
+
+bright_red = "#e51400"
+bright_yellow = "#b27c00"
+bright_green = "#008000"       # Comment
+bright_cyan = "#038387"
+bright_blue = "#0078d4"        # AccentFillSelectedTextBackground
+bright_magenta = "#8f08c4"     # keyword - control
